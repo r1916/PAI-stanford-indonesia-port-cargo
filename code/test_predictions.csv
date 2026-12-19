@@ -1,0 +1,121 @@
+port,direction,year,month,grew,model1_chance,model3_chance
+Balikpapan,Loaded,2025,10,0,0.435,0.525
+Balikpapan,Loaded,2025,11,0,0.435,0.525
+Balikpapan,Loaded,2025,12,0,0.435,0.525
+Balikpapan,Loaded,2026,1,0,0.435,0.525
+Balikpapan,Loaded,2026,2,0,0.435,0.525
+Balikpapan,Loaded,2026,3,0,0.435,0.525
+Balikpapan,Loaded,2026,4,1,0.435,0.525
+Balikpapan,Loaded,2026,5,1,0.435,0.578
+Balikpapan,Loaded,2026,6,0,0.435,0.578
+Balikpapan,Loaded,2026,7,1,0.435,0.525
+Balikpapan,Loaded,2026,8,1,0.435,0.578
+Balikpapan,Loaded,2026,9,0,0.435,0.578
+Balikpapan,Unloaded,2025,10,0,0.565,0.52
+Balikpapan,Unloaded,2025,11,0,0.565,0.52
+Balikpapan,Unloaded,2025,12,0,0.565,0.52
+Balikpapan,Unloaded,2026,1,0,0.565,0.52
+Balikpapan,Unloaded,2026,2,0,0.565,0.52
+Balikpapan,Unloaded,2026,3,0,0.565,0.52
+Balikpapan,Unloaded,2026,4,1,0.565,0.52
+Balikpapan,Unloaded,2026,5,1,0.565,0.573
+Balikpapan,Unloaded,2026,6,0,0.565,0.573
+Balikpapan,Unloaded,2026,7,0,0.565,0.52
+Balikpapan,Unloaded,2026,8,0,0.565,0.52
+Balikpapan,Unloaded,2026,9,0,0.565,0.52
+Belawan,Loaded,2025,10,1,0.739,0.739
+Belawan,Loaded,2025,11,1,0.739,0.739
+Belawan,Loaded,2025,12,1,0.739,0.739
+Belawan,Loaded,2026,1,1,0.739,0.739
+Belawan,Loaded,2026,2,1,0.739,0.739
+Belawan,Loaded,2026,3,1,0.739,0.739
+Belawan,Loaded,2026,4,1,0.739,0.739
+Belawan,Loaded,2026,5,0,0.739,0.739
+Belawan,Loaded,2026,6,0,0.739,0.695
+Belawan,Loaded,2026,7,0,0.739,0.695
+Belawan,Loaded,2026,8,0,0.739,0.695
+Belawan,Loaded,2026,9,0,0.739,0.695
+Belawan,Unloaded,2025,10,0,0.348,0.387
+Belawan,Unloaded,2025,11,0,0.348,0.387
+Belawan,Unloaded,2025,12,0,0.348,0.387
+Belawan,Unloaded,2026,1,1,0.348,0.387
+Belawan,Unloaded,2026,2,1,0.348,0.44
+Belawan,Unloaded,2026,3,1,0.348,0.44
+Belawan,Unloaded,2026,4,1,0.348,0.44
+Belawan,Unloaded,2026,5,0,0.348,0.44
+Belawan,Unloaded,2026,6,1,0.348,0.387
+Belawan,Unloaded,2026,7,1,0.348,0.44
+Belawan,Unloaded,2026,8,1,0.348,0.44
+Belawan,Unloaded,2026,9,1,0.348,0.44
+Makassar,Loaded,2025,10,1,0.609,0.609
+Makassar,Loaded,2025,11,1,0.609,0.609
+Makassar,Loaded,2025,12,1,0.609,0.609
+Makassar,Loaded,2026,1,1,0.609,0.609
+Makassar,Loaded,2026,2,1,0.609,0.609
+Makassar,Loaded,2026,3,0,0.609,0.609
+Makassar,Loaded,2026,4,1,0.609,0.556
+Makassar,Loaded,2026,5,1,0.609,0.609
+Makassar,Loaded,2026,6,1,0.609,0.609
+Makassar,Loaded,2026,7,1,0.609,0.609
+Makassar,Loaded,2026,8,1,0.609,0.609
+Makassar,Loaded,2026,9,1,0.609,0.609
+Makassar,Unloaded,2025,10,1,0.565,0.575
+Makassar,Unloaded,2025,11,1,0.565,0.575
+Makassar,Unloaded,2025,12,1,0.565,0.575
+Makassar,Unloaded,2026,1,1,0.565,0.575
+Makassar,Unloaded,2026,2,1,0.565,0.575
+Makassar,Unloaded,2026,3,1,0.565,0.575
+Makassar,Unloaded,2026,4,1,0.565,0.575
+Makassar,Unloaded,2026,5,1,0.565,0.575
+Makassar,Unloaded,2026,6,1,0.565,0.575
+Makassar,Unloaded,2026,7,1,0.565,0.575
+Makassar,Unloaded,2026,8,1,0.565,0.575
+Makassar,Unloaded,2026,9,1,0.565,0.575
+Tanjung Perak,Loaded,2025,10,1,0.565,0.575
+Tanjung Perak,Loaded,2025,11,1,0.565,0.575
+Tanjung Perak,Loaded,2025,12,1,0.565,0.575
+Tanjung Perak,Loaded,2026,1,1,0.565,0.575
+Tanjung Perak,Loaded,2026,2,1,0.565,0.575
+Tanjung Perak,Loaded,2026,3,0,0.565,0.575
+Tanjung Perak,Loaded,2026,4,1,0.565,0.522
+Tanjung Perak,Loaded,2026,5,1,0.565,0.575
+Tanjung Perak,Loaded,2026,6,1,0.565,0.575
+Tanjung Perak,Loaded,2026,7,1,0.565,0.575
+Tanjung Perak,Loaded,2026,8,1,0.565,0.575
+Tanjung Perak,Loaded,2026,9,1,0.565,0.575
+Tanjung Perak,Unloaded,2025,10,1,0.696,0.674
+Tanjung Perak,Unloaded,2025,11,1,0.696,0.674
+Tanjung Perak,Unloaded,2025,12,1,0.696,0.674
+Tanjung Perak,Unloaded,2026,1,1,0.696,0.674
+Tanjung Perak,Unloaded,2026,2,0,0.696,0.674
+Tanjung Perak,Unloaded,2026,3,1,0.696,0.624
+Tanjung Perak,Unloaded,2026,4,1,0.696,0.674
+Tanjung Perak,Unloaded,2026,5,1,0.696,0.674
+Tanjung Perak,Unloaded,2026,6,0,0.696,0.674
+Tanjung Perak,Unloaded,2026,7,1,0.696,0.624
+Tanjung Perak,Unloaded,2026,8,1,0.696,0.674
+Tanjung Perak,Unloaded,2026,9,1,0.696,0.674
+Tanjung Priok,Loaded,2025,10,1,0.739,0.706
+Tanjung Priok,Loaded,2025,11,1,0.739,0.706
+Tanjung Priok,Loaded,2025,12,1,0.739,0.706
+Tanjung Priok,Loaded,2026,1,1,0.739,0.706
+Tanjung Priok,Loaded,2026,2,1,0.739,0.706
+Tanjung Priok,Loaded,2026,3,0,0.739,0.706
+Tanjung Priok,Loaded,2026,4,1,0.739,0.659
+Tanjung Priok,Loaded,2026,5,1,0.739,0.706
+Tanjung Priok,Loaded,2026,6,1,0.739,0.706
+Tanjung Priok,Loaded,2026,7,1,0.739,0.706
+Tanjung Priok,Loaded,2026,8,1,0.739,0.706
+Tanjung Priok,Loaded,2026,9,1,0.739,0.706
+Tanjung Priok,Unloaded,2025,10,1,0.609,0.59
+Tanjung Priok,Unloaded,2025,11,1,0.609,0.641
+Tanjung Priok,Unloaded,2025,12,1,0.609,0.641
+Tanjung Priok,Unloaded,2026,1,1,0.609,0.641
+Tanjung Priok,Unloaded,2026,2,1,0.609,0.641
+Tanjung Priok,Unloaded,2026,3,1,0.609,0.641
+Tanjung Priok,Unloaded,2026,4,1,0.609,0.641
+Tanjung Priok,Unloaded,2026,5,1,0.609,0.641
+Tanjung Priok,Unloaded,2026,6,1,0.609,0.641
+Tanjung Priok,Unloaded,2026,7,1,0.609,0.641
+Tanjung Priok,Unloaded,2026,8,1,0.609,0.641
+Tanjung Priok,Unloaded,2026,9,1,0.609,0.641

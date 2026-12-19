@@ -1,0 +1,121 @@
+port,direction,year,month,tons,tons_prev_year,yoy_pct,grew
+Belawan,Unloaded,2025,10,757871,770110,-1.6,0
+Belawan,Unloaded,2025,11,688814,752964,-8.5,0
+Belawan,Unloaded,2025,12,733220,824624,-11.1,0
+Belawan,Unloaded,2026,1,736503,616011,19.6,1
+Belawan,Unloaded,2026,2,624530,611872,2.1,1
+Belawan,Unloaded,2026,3,738153,649542,13.6,1
+Belawan,Unloaded,2026,4,701192,671921,4.4,1
+Belawan,Unloaded,2026,5,656688,754080,-12.9,0
+Belawan,Unloaded,2026,6,777950,703883,10.5,1
+Belawan,Unloaded,2026,7,756507,666651,13.5,1
+Belawan,Unloaded,2026,8,832136,696555,19.5,1
+Belawan,Unloaded,2026,9,784998,742638,5.7,1
+Belawan,Loaded,2025,10,331268,281800,17.6,1
+Belawan,Loaded,2025,11,284227,252596,12.5,1
+Belawan,Loaded,2025,12,307212,265937,15.5,1
+Belawan,Loaded,2026,1,294777,267529,10.2,1
+Belawan,Loaded,2026,2,243499,240622,1.2,1
+Belawan,Loaded,2026,3,254270,243582,4.4,1
+Belawan,Loaded,2026,4,282904,241802,17.0,1
+Belawan,Loaded,2026,5,266437,292159,-8.8,0
+Belawan,Loaded,2026,6,270143,324933,-16.9,0
+Belawan,Loaded,2026,7,266510,322645,-17.4,0
+Belawan,Loaded,2026,8,281590,303925,-7.3,0
+Belawan,Loaded,2026,9,293237,295333,-0.7,0
+Tanjung Priok,Unloaded,2025,10,1586975,1465136,8.3,1
+Tanjung Priok,Unloaded,2025,11,1582543,706688,123.9,1
+Tanjung Priok,Unloaded,2025,12,1613147,1529388,5.5,1
+Tanjung Priok,Unloaded,2026,1,1538462,1348255,14.1,1
+Tanjung Priok,Unloaded,2026,2,1555389,1184320,31.3,1
+Tanjung Priok,Unloaded,2026,3,1439740,1344440,7.1,1
+Tanjung Priok,Unloaded,2026,4,1532531,1185697,29.3,1
+Tanjung Priok,Unloaded,2026,5,1732348,1379499,25.6,1
+Tanjung Priok,Unloaded,2026,6,1611112,1406606,14.5,1
+Tanjung Priok,Unloaded,2026,7,1736123,1506320,15.3,1
+Tanjung Priok,Unloaded,2026,8,1690075,1547384,9.2,1
+Tanjung Priok,Unloaded,2026,9,1584475,1579094,0.3,1
+Tanjung Priok,Loaded,2025,10,1498062,1412212,6.1,1
+Tanjung Priok,Loaded,2025,11,1446473,1126834,28.4,1
+Tanjung Priok,Loaded,2025,12,1500225,1353850,10.8,1
+Tanjung Priok,Loaded,2026,1,1501271,1301435,15.4,1
+Tanjung Priok,Loaded,2026,2,1434844,1283444,11.8,1
+Tanjung Priok,Loaded,2026,3,1233291,1281125,-3.7,0
+Tanjung Priok,Loaded,2026,4,1515684,1118304,35.5,1
+Tanjung Priok,Loaded,2026,5,1549087,1454931,6.5,1
+Tanjung Priok,Loaded,2026,6,1449892,1322723,9.6,1
+Tanjung Priok,Loaded,2026,7,1621857,1484536,9.3,1
+Tanjung Priok,Loaded,2026,8,1536713,1422106,8.1,1
+Tanjung Priok,Loaded,2026,9,1595781,1464645,9.0,1
+Tanjung Perak,Unloaded,2025,10,1709956,1612666,6.0,1
+Tanjung Perak,Unloaded,2025,11,1647607,1476450,11.6,1
+Tanjung Perak,Unloaded,2025,12,1896586,1737036,9.2,1
+Tanjung Perak,Unloaded,2026,1,1459671,1332404,9.6,1
+Tanjung Perak,Unloaded,2026,2,1550659,3562388,-56.5,0
+Tanjung Perak,Unloaded,2026,3,1659559,1617194,2.6,1
+Tanjung Perak,Unloaded,2026,4,1683028,1436884,17.1,1
+Tanjung Perak,Unloaded,2026,5,1770296,1451460,22.0,1
+Tanjung Perak,Unloaded,2026,6,1787646,1795713,-0.4,0
+Tanjung Perak,Unloaded,2026,7,1942729,1770493,9.7,1
+Tanjung Perak,Unloaded,2026,8,1800114,1690123,6.5,1
+Tanjung Perak,Unloaded,2026,9,2106040,1595672,32.0,1
+Tanjung Perak,Loaded,2025,10,1257343,1252329,0.4,1
+Tanjung Perak,Loaded,2025,11,1346031,1185637,13.5,1
+Tanjung Perak,Loaded,2025,12,1330454,1274267,4.4,1
+Tanjung Perak,Loaded,2026,1,1115444,1030986,8.2,1
+Tanjung Perak,Loaded,2026,2,1143567,1067331,7.1,1
+Tanjung Perak,Loaded,2026,3,1132094,1193633,-5.2,0
+Tanjung Perak,Loaded,2026,4,1219947,892262,36.7,1
+Tanjung Perak,Loaded,2026,5,1269391,1152028,10.2,1
+Tanjung Perak,Loaded,2026,6,1312383,1149803,14.1,1
+Tanjung Perak,Loaded,2026,7,1339538,1267885,5.7,1
+Tanjung Perak,Loaded,2026,8,1368362,1235521,10.8,1
+Tanjung Perak,Loaded,2026,9,1369094,1238650,10.5,1
+Balikpapan,Unloaded,2025,10,149076,208320,-28.4,0
+Balikpapan,Unloaded,2025,11,134316,215694,-37.7,0
+Balikpapan,Unloaded,2025,12,163341,231591,-29.5,0
+Balikpapan,Unloaded,2026,1,128286,189768,-32.4,0
+Balikpapan,Unloaded,2026,2,150244,159157,-5.6,0
+Balikpapan,Unloaded,2026,3,128657,169531,-24.1,0
+Balikpapan,Unloaded,2026,4,138401,115437,19.9,1
+Balikpapan,Unloaded,2026,5,138741,136182,1.9,1
+Balikpapan,Unloaded,2026,6,136457,154245,-11.5,0
+Balikpapan,Unloaded,2026,7,151844,159459,-4.8,0
+Balikpapan,Unloaded,2026,8,147207,149377,-1.5,0
+Balikpapan,Unloaded,2026,9,140627,148679,-5.4,0
+Balikpapan,Loaded,2025,10,102766,111303,-7.7,0
+Balikpapan,Loaded,2025,11,87465,113399,-22.9,0
+Balikpapan,Loaded,2025,12,101954,115591,-11.8,0
+Balikpapan,Loaded,2026,1,97417,106310,-8.4,0
+Balikpapan,Loaded,2026,2,92900,93070,-0.2,0
+Balikpapan,Loaded,2026,3,94198,99084,-4.9,0
+Balikpapan,Loaded,2026,4,95743,74806,28.0,1
+Balikpapan,Loaded,2026,5,96436,91493,5.4,1
+Balikpapan,Loaded,2026,6,101296,105572,-4.1,0
+Balikpapan,Loaded,2026,7,104106,101019,3.1,1
+Balikpapan,Loaded,2026,8,100937,98592,2.4,1
+Balikpapan,Loaded,2026,9,96399,101674,-5.2,0
+Makassar,Unloaded,2025,10,492919,479911,2.7,1
+Makassar,Unloaded,2025,11,439214,401215,9.5,1
+Makassar,Unloaded,2025,12,469841,405099,16.0,1
+Makassar,Unloaded,2026,1,514176,366755,40.2,1
+Makassar,Unloaded,2026,2,446165,402611,10.8,1
+Makassar,Unloaded,2026,3,474881,419283,13.3,1
+Makassar,Unloaded,2026,4,466758,308045,51.5,1
+Makassar,Unloaded,2026,5,604021,471733,28.0,1
+Makassar,Unloaded,2026,6,534646,397442,34.5,1
+Makassar,Unloaded,2026,7,549988,402791,36.5,1
+Makassar,Unloaded,2026,8,654938,511539,28.0,1
+Makassar,Unloaded,2026,9,531401,461749,15.1,1
+Makassar,Loaded,2025,10,437296,374068,16.9,1
+Makassar,Loaded,2025,11,402911,357364,12.7,1
+Makassar,Loaded,2025,12,371180,335611,10.6,1
+Makassar,Loaded,2026,1,362025,339569,6.6,1
+Makassar,Loaded,2026,2,384652,355030,8.3,1
+Makassar,Loaded,2026,3,341896,395998,-13.7,0
+Makassar,Loaded,2026,4,375986,291721,28.9,1
+Makassar,Loaded,2026,5,417031,384589,8.4,1
+Makassar,Loaded,2026,6,431976,387945,11.3,1
+Makassar,Loaded,2026,7,440986,409388,7.7,1
+Makassar,Loaded,2026,8,439644,373518,17.7,1
+Makassar,Loaded,2026,9,471849,388010,21.6,1
